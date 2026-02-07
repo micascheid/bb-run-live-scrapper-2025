@@ -1,0 +1,99 @@
+{
+  "test_fishery_time_period": "June 15-16, 2025",
+  "stations": "All Stations",
+  "fish_counts": {
+    "sampled": 226,
+    "analyzed": 188,
+    "adequate_data": 186
+  },
+  "stock_composition": [
+    {
+      "reporting_group": "North Peninsula",
+      "estimate": 1.4,
+      "confidence_interval": {
+        "lower": 0.0,
+        "upper": 5.1
+      }
+    },
+    {
+      "reporting_group": "Ugashik",
+      "estimate": 14.6,
+      "confidence_interval": {
+        "lower": 7.8,
+        "upper": 21.7
+      }
+    },
+    {
+      "reporting_group": "Egegik",
+      "estimate": 11.9,
+      "confidence_interval": {
+        "lower": 6.9,
+        "upper": 17.8
+      }
+    },
+    {
+      "reporting_group": "Naknek",
+      "estimate": 7.8,
+      "confidence_interval": {
+        "lower": 3.9,
+        "upper": 12.6
+      }
+    },
+    {
+      "reporting_group": "Alagnak",
+      "estimate": 7.0,
+      "confidence_interval": {
+        "lower": 0.0,
+        "upper": 15.0
+      }
+    },
+    {
+      "reporting_group": "Kvichak",
+      "estimate": 4.8,
+      "confidence_interval": {
+        "lower": 0.2,
+        "upper": 9.9
+      }
+    },
+    {
+      "reporting_group": "Nushagak",
+      "estimate": 27.3,
+      "confidence_interval": {
+        "lower": 16.6,
+        "upper": 38.5
+      }
+    },
+    {
+      "reporting_group": "Wood",
+      "estimate": 23.2,
+      "confidence_interval": {
+        "lower": 15.9,
+        "upper": 30.8
+      }
+    },
+    {
+      "reporting_group": "Igushik",
+      "estimate": 0.8,
+      "confidence_interval": {
+        "lower": 0.0,
+        "upper": 6.3
+      }
+    },
+    {
+      "reporting_group": "Togiak",
+      "estimate": 0.1,
+      "confidence_interval": {
+        "lower": 0.0,
+        "upper": 0.5
+      }
+    },
+    {
+      "reporting_group": "Kuskokwim",
+      "estimate": 1.1,
+      "confidence_interval": {
+        "lower": 0.0,
+        "upper": 8.2
+      }
+    }
+  ]
+}

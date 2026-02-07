@@ -1,0 +1,54 @@
+{
+  "report_date": "2025-06-13",
+  "overall_daily_catch_index": 3,
+  "stations": [
+    {
+      "station_code": "S2",
+      "daily_catch_index": -1
+    },
+    {
+      "station_code": "S4",
+      "daily_catch_index": -1
+    },
+    {
+      "station_code": "S6",
+      "daily_catch_index": 6
+    },
+    {
+      "station_code": "S8",
+      "daily_catch_index": 11
+    },
+    {
+      "station_code": "S10",
+      "daily_catch_index": 11
+    },
+    {
+      "station_code": "S12",
+      "daily_catch_index": 0
+    },
+    {
+      "station_code": "S14",
+      "daily_catch_index": 0
+    },
+    {
+      "station_code": "S16",
+      "daily_catch_index": 0
+    },
+    {
+      "station_code": "S18",
+      "daily_catch_index": 3
+    },
+    {
+      "station_code": "S20",
+      "daily_catch_index": 0
+    },
+    {
+      "station_code": "S22",
+      "daily_catch_index": 0
+    },
+    {
+      "station_code": "S24",
+      "daily_catch_index": 15
+    }
+  ]
+}

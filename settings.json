@@ -1,0 +1,5 @@
+{
+    "workbench.editorAssociations": {
+        "*.csv": "edit-csv.editor"
+    }
+}

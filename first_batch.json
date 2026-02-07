@@ -1,0 +1,122 @@
+[
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 148,
+    "count_cumulative": 148,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-06 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 411,
+    "count_cumulative": 559,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-07 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 295,
+    "count_cumulative": 854,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-08 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 674,
+    "count_cumulative": 1528,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-09 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 5343,
+    "count_cumulative": 6871,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-10 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 7510,
+    "count_cumulative": 14381,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-11 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 6372,
+    "count_cumulative": 20753,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-12 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 13497,
+    "count_cumulative": 34250,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-13 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 23020,
+    "count_cumulative": 57270,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-14 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 41374,
+    "count_cumulative": 98644,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-15 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 87646,
+    "count_cumulative": 186290,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-16 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 98722,
+    "count_cumulative": 285012,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-17 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Wood River",
+    "count_daily": 24192,
+    "count_cumulative": 24192,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-17 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Nushagak River",
+    "count_daily": 56554,
+    "count_cumulative": 341566,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-18 00:00:00",
+    "count_year": 2024
+  },
+  {
+    "stream_name": "Wood River",
+    "count_daily": 28200,
+    "count_cumulative": 52392,
+    "species_desc": "Sockeye",
+    "count_date": "2025-06-18 00:00:00",
+    "count_year": 2024
+  }
+]
